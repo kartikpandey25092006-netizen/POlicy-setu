@@ -63,7 +63,7 @@ Follow these steps to set up the project locally.
 ### 1. Clone the Repository
 
 \`\`\`bash
-git clone https://github.com/lakshaybalani14/policysetu.git
+git clone https://github.com/kartikpandey25092006-netizen/policysetu.git
 cd policysetu
 \`\`\`
 
